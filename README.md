@@ -1,6 +1,6 @@
 # Otel Rezervasyon Sistemi (Otel Kiraz)
 
-Bu depo, Murat Yücedağ'ın **Otel Rezervasyon Sistemi** kursundaki projenin ekran görüntülerini içerir. Projeyi Haziran 2024'te okuldaki Proje-2 dersi için Otel Kiraz adıyla uyarladım.
+Bu depo, Murat Yücedağ'ın **Otel Rezervasyon Sistemi** kursundaki projenin ekran görüntülerini içerir. Projeyi Haziran 2024'te üniversitedeki Proje-1 dersi için Otel Kiraz adıyla uyarladım.
 
 Projenin aslı ve kodu kursa aittir, bu yüzden kaynak kod burada yer almaz. Kurs tanıtımı: [YouTube](https://www.youtube.com/watch?v=9LJpavsw_R4)
 
