@@ -51,4 +51,3 @@ Sistem, aynı SQL Server veritabanını kullanan iki uygulamadan oluşur:
 
 C#, ASP.NET MVC, Windows Forms, DevExpress, Entity Framework, SQL Server
 
-> Ekran görüntülerindeki telefon, e-posta ve şifre alanları kapatılmıştır.
