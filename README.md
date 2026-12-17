@@ -1,53 +1,52 @@
-# Otel Rezervasyon Sistemi (Otel Kiraz)
+# Hotel Reservation System (Otel Kiraz)
 
-Bu depo, Murat Yücedağ'ın **Otel Rezervasyon Sistemi** kursundaki projenin ekran görüntülerini içerir. Projeyi Haziran 2024'te üniversitedeki Proje-1 dersi için Otel Kiraz adıyla uyarladım.
+This repository contains screenshots of the project from Murat Yücedağ's **Hotel Reservation System** course. In June 2024 I adapted it under the name Otel Kiraz for a project course at university.
 
-Projenin aslı ve kodu kursa aittir, bu yüzden kaynak kod burada yer almaz. Kurs tanıtımı: [YouTube](https://www.youtube.com/watch?v=9LJpavsw_R4)
+The original project and its code belong to the course, so the source code is not included here. Course introduction (in Turkish): [YouTube](https://www.youtube.com/watch?v=9LJpavsw_R4)
 
-## Nasıl çalışıyor?
+## How it works
 
-Sistem, aynı SQL Server veritabanını kullanan iki uygulamadan oluşur:
+The system has two applications that share the same SQL Server database. Both interfaces are in Turkish.
 
-- **Web sitesi:** Misafir kayıt olur, giriş yapar ve rezervasyon oluşturur.
-- **Personel uygulaması:** Siteden gelen kayıt ve ön rezervasyonlar burada görünür. Misafir, oda, ürün ve kasa takibi de buradan yapılır.
+- **Website:** Guests sign up, log in and make reservations.
+- **Staff application:** Sign-ups and pre-reservations from the website appear here. It is also used to manage guests, rooms, products and the cash register.
 
-## Web sitesi
+## Website
 
-### Ana sayfa
+### Home page
 
-![Ana sayfa](ekran/anasayfa.png)
+![Home page](ekran/anasayfa.png)
 
-### Kayıt
+### Sign up
 
-![Kayıt formu](ekran/kayit.png)
+![Sign-up form](ekran/kayit.png)
 
-### Misafir paneli
+### Guest panel
 
-![Profil sayfası](ekran/profil.png)
+![Profile page](ekran/profil.png)
 
-### Rezervasyon
+### Reservation
 
-![Rezervasyon formu](ekran/rezervasyon.png)
+![Reservation form](ekran/rezervasyon.png)
 
-## Personel uygulaması
+## Staff application
 
-### Ana ekran
+### Main screen
 
-![Ana ekran](ekran/personel-ana-ekran.png)
+![Main screen](ekran/personel-ana-ekran.png)
 
-### Siteden gelen ön rezervasyonlar
+### Pre-reservations from the website
 
-![Ön rezervasyonlar](ekran/on-rezervasyonlar.png)
+![Pre-reservations](ekran/on-rezervasyonlar.png)
 
-### Oda doluluk grafiği
+### Room occupancy chart
 
-![Oda doluluk grafiği](ekran/oda-doluluk.png)
+![Room occupancy chart](ekran/oda-doluluk.png)
 
-## Veritabanı
+## Database
 
-![Veritabanı şeması](ekran/veritabani.png)
+![Database diagram](ekran/veritabani.png)
 
-## Kullanılan teknolojiler
+## Technologies
 
 C#, ASP.NET MVC, Windows Forms, DevExpress, Entity Framework, SQL Server
-
